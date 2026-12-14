@@ -1,0 +1,24 @@
+.Osint {
+    width: 100%;
+}
+
+.Osint__presentation {
+    background-color: black;
+    padding: .5rem;
+    margin-top: 10px;
+    margin-bottom: 1rem;
+    padding-bottom: 2rem;
+    padding-top: 1rem;
+}
+
+.Osint__presentation h1 {
+    color: var(--carmesi-color);
+    text-align: center;
+    font-size: clamp(1.6rem, 4vw, 2.2rem);
+}
+
+.Osint__presentation p {
+    text-align: center;
+    color: #fff;
+    font-size: (1rem, 2vw, 1.2rem);
+}

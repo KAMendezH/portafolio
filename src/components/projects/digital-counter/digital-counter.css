@@ -1,0 +1,39 @@
+.digital__counter {
+    width: 100%;
+    background-color: black;
+    min-height: 100dvh;
+}
+
+.digital__counter header {
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    width: 100%;
+    border-bottom: solid 2px #fff;
+}
+
+
+.digital__counter__description {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+.digital__counter__description h3 {
+    color: #686868;
+    text-align: center;
+
+}
+
+.digital__counter__description p {
+    color: #fff;
+    text-align: center;
+}
+
+
+/* PARTS */
+.digital__counter__parts {
+    border-radius: 20px;
+    text-align: center;
+    margin: 4rem 0;
+    padding: 5px;
+    background: linear-gradient(-40deg, red,rgb(155, 155, 4));
+}

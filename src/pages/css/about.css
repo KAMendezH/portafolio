@@ -1,0 +1,94 @@
+.AboutMe {
+    height: 100%;
+    width: 100%;
+    
+
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+
+
+/* ABOUTME CONTAINER */
+.AboutMe__presentation{
+    display: flex;
+    align-items: center;
+    background-color: black;
+
+    /* background-color: #3005055e; */
+    padding: 1rem;
+
+    /* backdrop-filter: blur(30px); */
+    border-radius: 10px;
+    border: solid 1px #bd494988;
+    gap: 1rem;
+}
+
+
+/* IMAGEN */
+.AboutMe__presentation__perfil {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    box-shadow: 0 0 10px var(--rojo-color), 0 0 5px var(--carmesi-color);
+}
+
+
+
+/* INFORMACIÓN */
+.AboutMe__presentation__info div {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: .3rem;
+    margin-bottom: .4rem;
+}
+
+.AboutMe__presentation__info span {
+    border: solid 1px var(--rojo-color);
+    border-radius: 20px;
+    padding: 0 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #330511;
+    color: var(--rojo-color);
+    font-size: clamp(.6rem, 2vw, .9rem);
+}
+
+.AboutMe__presentation__info p{
+    color: #74555d;
+    font-size: clamp(.8rem, 2vw, 1.2rem);
+}
+
+
+/* UNIVERSITY */
+.AboutMe__university {
+    background-color: var(--rojo-color);
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+.AboutMe__university h1{
+    text-align: center;
+    color: #000;
+    font-size: clamp(1.6rem, 3vw, 2rem);
+}
+
+/* HOBBIES */
+.AboutMe__hobbies {
+    background-color: #000;
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+.AboutMe__hobbies h1{
+    color: var(--carmesi-color);
+    text-align: center;
+    font-size:  clamp(1.6rem, 3vw, 2rem);
+}
+
+.AboutMe__hobbies p {
+    color: #74555d;
+}

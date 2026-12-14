@@ -1,0 +1,29 @@
+.Components {
+    width: 100%;
+}
+
+.Components__presentation {
+    background-color: #000;
+    width: 100%;
+    margin: 1rem 0;
+    padding: 1rem;
+}
+
+
+
+.Components__presentation p {
+    color: #fff;
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    text-align: center;
+    font-weight: 500;
+    margin-bottom: 2rem;
+}
+
+
+.Components__content__cards {
+    width: 100%;
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: space-between; 
+}

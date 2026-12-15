@@ -7,7 +7,7 @@ export const projects: ProjectCardProps[] = [
         technologies: ['React', 'TypeScript', 'CSS'],
         project: 'Shopy-Pets',
         description: 'Web site about a pet shop',
-        url: '#',
+        url: 'https://shopy-pets.netlify.app/',
         buttonText: "Visit Project"
     },
     {
@@ -49,6 +49,14 @@ export const projects: ProjectCardProps[] = [
         description: 'A JavaScript automatization to login in Instagram without be detected.',
         url: '#',
         buttonText: "Not availible yet"
+    },
+    {
+        type: "Web",
+        technologies: ["React", "TypeScript", "CSS"],
+        project: "Digital Invitation",
+        description: "A christmas web invitation",
+        url: "https://estocolmo-invitacion-navidena-2026.netlify.app/",
+        buttonText: "Visit Project"
     },
     {
         type: "Web",

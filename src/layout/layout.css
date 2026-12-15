@@ -1,24 +1,4 @@
-/* .Layout__section{
-    display: grid;
-    grid-template-areas: 
-        "header"
-        "main"
-        "main"
-        "main"
-        "footer"
-    ;
-    width: 100%;
-    min-height: 100dvh;
-    height: 100dvh;
-    align-content: space-between;
 
-    background: 
-        radial-gradient(circle 50px, var(--carmesi-color), transparent),
-        radial-gradient(circle 100px at right, var(--carmesi-color), transparent),
-    ;
-   
-    background-color: ;
-} */
 .Layout__section {
     display: grid;
     grid-template-areas:
@@ -28,6 +8,7 @@
         "main"
         "footer"
     ;
+    overflow-x: hidden;
     align-content: space-between;
     width: 100%;
     min-height: 100dvh;

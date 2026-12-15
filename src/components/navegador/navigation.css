@@ -43,7 +43,7 @@
 
 /* RESPONSIVE */
 
-@media (min-width: 430px) {
+@media (min-width: 570px) {
     .Navigation{
         display: flex;
        

@@ -212,7 +212,7 @@
 /* RESPONSIVE */
 /* 375 */
 
-@media (min-width: 430px) {
+@media (min-width: 570px) {
     .Header__emty-space{
         display: none;
     }

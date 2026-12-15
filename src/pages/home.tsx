@@ -27,7 +27,7 @@ export default function Home() {
                     </h3>
                     <h4>Look out my CV in the next link:</h4>
                     <div className='Home__enlace'>
-                        <a href="../../public/cv/cv2026.pdf" target='_blank'>Open CV</a>
+                        <a href="/cv/cv2026.pdf" target='_blank'>Open CV</a>
                     </div>
                 </ContentCenter>
             </div>
